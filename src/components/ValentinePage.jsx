@@ -162,7 +162,7 @@ const ValentinePage = () => {
             </p>
             
             <div className="space-y-2 border-t-2 border-pink-100 pt-4">
-              <p className="text-gray-600 font-medium italic"> to my pineapple ❤️</p>
+              <p className="text-gray-600 font-medium italic"> to my pineapple❤️</p>
               
             </div>
           </div>
